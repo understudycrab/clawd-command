@@ -1,0 +1,1 @@
+{ "name": "clawd", "version": "0.1.0", "description": "Type /clawd dance, /clawd roam, or anything you like, and Clawd the pixel crab acts it out.", "author": { "name": "Clawd mod authors" }, "license": "MIT", "types": "./types/index.d.ts" }

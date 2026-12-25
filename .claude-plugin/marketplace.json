@@ -1,0 +1,1 @@
+{ "name": "clawd-mod", "description": "The Clawd mod for Claude Code.", "owner": { "name": "Clawd mod authors" }, "plugins": [{ "name": "clawd", "source": "./", "description": "Clawd the pixel crab acts out what you type." }] }
